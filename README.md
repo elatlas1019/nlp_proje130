@@ -31,7 +31,7 @@ streamlit run streamlit_app.py
 
 Bu proje GitHub'a yüklenmeye hazırdır. `.gitignore` dosyası hassas verilerin (`.env`) yüklenmesini engelleyecektir.
 
-İrem Burcu Orhan
+Geliştiren:İrem Burcu Orhan
 
 
 # nlp_proje130
